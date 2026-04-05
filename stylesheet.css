@@ -1,0 +1,72 @@
+/*Image customization*/
+img {
+    display: block;
+    width: 70%;
+    height: 70%;
+    border: 10px solid rgb(142, 138, 65);
+    padding: 10px;
+    margin: auto;
+    margin-top: 75px;
+}
+/*Style the header, main content, navigation bar*/
+header{
+    background-color: rgb(130, 185, 248);
+    text-align: center;
+    padding: 25px;
+    font-size:30px;
+}
+
+main{
+    background-color: rgb(192, 186, 118);
+    padding: 10px;
+}
+
+nav{
+    background-color: aliceblue;
+    width: 50%;
+}
+
+nav ol {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    padding: 10px;
+}
+
+/*These are to adjust the layout of the page*/
+.container {
+    display: grid;
+    grid-template-areas:
+    "header header"
+    "content content"
+    "footer footer";
+    background-color: aliceblue;
+    padding: 5px;
+}
+
+.container div{
+    background-color: aliceblue;
+    padding: 10px;
+}
+
+.container div.header{
+    grid-area: header;
+}
+
+.container div.content{
+    grid-area: content;
+}
+
+.container div.footer{
+    grid-area: footer;
+    text-align: center;
+    background-color: rgb(130, 185, 248);
+}
+
+/*This is to add a background to the paragraphs*/
+#summary {
+    background-color: aliceblue;
+}
